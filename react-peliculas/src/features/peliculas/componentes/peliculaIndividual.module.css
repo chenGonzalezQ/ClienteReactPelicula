@@ -1,0 +1,23 @@
+
+.tarjeta{
+    margin-right:0;
+    margin-bottom: 10px;
+    
+    text-align: center;
+}
+
+.tarjeta p{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.tarjeta img{
+    width: 200px;
+    height: 300px;
+
+    
+}
+
+.tarjeta a{
+    text-decoration: none;
+}

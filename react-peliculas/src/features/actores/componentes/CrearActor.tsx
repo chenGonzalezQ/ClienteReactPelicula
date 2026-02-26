@@ -1,0 +1,20 @@
+import type { SubmitHandler } from "react-hook-form";
+import FormularioActor from "./FormularioActor";
+import type ActorCreacion from "../modelos/ActorCreacion.model";
+
+export default function CrearActor(){
+
+
+const onSubmit:SubmitHandler<ActorCreacion>=async(data)=>{
+  console.log(data);
+  await new Promise(resolve=>setTimeout(resolve,2000));
+  console.log('listo')
+};
+
+    return(
+        <>
+        <h3>Crear actor</h3>
+        <FormularioActor onSubmit={onSubmit}></FormularioActor>
+        </>
+    )
+}
